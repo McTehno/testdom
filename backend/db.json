@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Alkimist",
+      "author": "Paulo Coelho",
+      "genre": "Roman",
+      "shortDescription": "Mlad pastir Santiago se poda na pot iskanja svojega osebnega mita.",
+      "description": "Santiago, andaluzijski pastir, sanja o skritem zakladu pri egiptovskih piramidah. Odloči se, da bo sledil svojim sanjam, na poti pa sreča različne ljudi, ki mu pomagajo razumeti pomen usode, osebnega mita in poslušanja srca."
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopija",
+      "shortDescription": "Družba pod stalnim nadzorom in nadzorom misli Velikega brata.",
+      "description": "Roman prikazuje totalitarno družbo, v kateri je vsak vidik življenja nadzorovan. Winston Smith začne dvomiti v režim in potiho razmišljati o uporu. Zgodba raziskuje teme nadzora, svobode, resnice in manipulacije."
+    },
+    {
+      "id": 3,
+      "title": "Umetnost vojne",
+      "author": "Sun Tzu",
+      "genre": "Strokovna literatura",
+      "shortDescription": "Klasično delo o strategiji, uporabno tudi izven vojaškega konteksta.",
+      "description": "Knjiga vsebuje niz kratkih poglavij, ki opisujejo principe vojskovanja, strateškega razmišljanja in vodenja. Čeprav je napisana kot vojaški priročnik, se danes uporablja tudi v poslu, športu in osebnem razvoju."
+    },
+    {
+      "id": 4,
+      "title": "Harry Potter in kamen modrosti",
+      "author": "J. K. Rowling",
+      "genre": "Fantazija",
+      "shortDescription": "Deček, ki odkrije, da je čarovnik, in prvič odide na Bradavičarko.",
+      "description": "Harry Potter izve, da je čarovnik, in začne obiskovati šolo čarovništva in veščin Bradavičarka. Skupaj s prijateljema Ronom in Hermiono razkriva skrivnosti kamna modrosti in se prvič sreča s temno silo, ki stoji za njegov preteklimi dogodki."
+    },
+    {
+      "id": 5,
+      "title": "Mož, ki je sadil drevesa",
+      "author": "Jean Giono",
+      "genre": "Novela",
+      "shortDescription": "Zgodba o vztrajnosti posameznika, ki s sajenjem dreves spremeni pokrajino.",
+      "description": "Pripovedovalec sreča samotnega pastirja, ki vsak dan sadi drevesa v opustošenem in skoraj mrtvem kraju. Z leti se pokrajina spremeni v cvetoč gozd, zgodba pa poudarja moč posameznika in vpliv majhnih, a vztrajnih dejanj."
+    }
+  ]
+}
